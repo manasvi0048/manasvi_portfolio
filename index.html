@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Manasvi | Portfolio</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <div class="container">
+        <h1 id="name">Manasvi M</h1>
+        <p id="bio"></p>
+        
+        <div class="section">
+            <h3>My Skills</h3>
+            <div id="skills"></div>
+        </div>
+
+        <div class="section">
+            <h3>My Projects</h3>
+            <div id="projects-grid"></div>
+        <div class="section">
+            <h3>Contact Me</h3>
+            <div class="contact-card">
+                <p>Interested in working together? Drop me a message!</p>
+                <a href="mailto:manasviamgoud@gmail.com" class="contact-btn">Send an Email</a>
+                <div class="social-links">
+                    <a href="#">LinkedIn</a>
+                    <a href="#">GitHub</a>
+                    <a href="#">Twitter</a>
+                    <p class="phone-number">
+                        <a href="tel:+919741313001" style="color: inherit; text-decoration: none;">+91 9741313001</a>
+                        </p>
+                </div>    
+        </div>
+    </div>
+
+    <script>
+        const data = {
+            name: "Manasvi M",
+            bio: "Creative Developer & Designer building digital experiences.",
+            expertise: ["HTML5", "CSS3", "JavaScript", "UI Design"],
+            works: [
+                { title: "Portfolio Website", category: "Web Design" },
+                { title: "Personal Project", category: "Development" },
+                { title: "Design Concept", category: "Creative" }
+            ]
+        };
+
+        function loadProfile() {
+            document.getElementById('name').innerText = data.name;
+            document.getElementById('bio').innerText = data.bio;
+
+            const skillsDiv = document.getElementById('skills');
+            skillsDiv.innerHTML = ""; 
+            data.expertise.forEach(skill => {
+                skillsDiv.innerHTML += `<span class="skill-tag">${skill}</span>`;
+            });
+
+            const grid = document.getElementById('projects-grid');
+            grid.innerHTML = ""; 
+            data.works.forEach(work => {
+                grid.innerHTML += `
+                    <div class="box">
+                        <strong>${work.title}</strong><br>
+                        <small>${work.category}</small>
+                    </div>`;
+            });
+        }
+
+        window.onload = loadProfile;
+    </script>
+</body>
+</html>

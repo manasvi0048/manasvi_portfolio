@@ -1,0 +1,88 @@
+@import url('https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;600&display=swap');
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    background: #fdfcfb; 
+    color: #1a1a1a;
+    font-family: 'Outfit', sans-serif;
+    padding: 80px 20px;
+    line-height: 1.6;
+}
+
+.container {
+    max-width: 900px;
+    margin: auto;
+}
+
+h1 { font-size: 3.5rem; margin-bottom: 10px; letter-spacing: -1px; }
+#bio { font-size: 1.2rem; color: #64748b; margin-bottom: 40px; max-width: 600px; }
+
+.section { margin-top: 60px; }
+h3 { margin-bottom: 25px; font-size: 1.5rem; color: #1e293b; }
+
+/* Skills */
+.skill-tag {
+    background: #eef2ff;
+    color: #6366f1;
+    padding: 10px 20px;
+    border-radius: 50px;
+    margin: 5px;
+    display: inline-block;
+    font-weight: 600;
+    font-size: 0.9rem;
+}
+
+/* Project Cards */
+#projects-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+    gap: 25px;
+}
+
+.box {
+    background: white;
+    padding: 35px;
+    border-radius: 30px;
+    border: 1px solid #f1f5f9;
+    box-shadow: 10px 10px 30px rgba(0,0,0,0.02);
+    transition: 0.3s;
+}
+
+.box:hover {
+    transform: translateY(-10px);
+    box-shadow: 10px 20px 40px rgba(99, 102, 241, 0.1);
+    border-color: #6366f1;
+}
+
+/* Contact Button */
+.contact-btn {
+    display: inline-block;
+    background: #1e293b;
+    color: white !important;
+    padding: 15px 35px;
+    border-radius: 15px;
+    text-decoration: none;
+    font-weight: 600;
+    margin-top: 15px;
+    transition: 0.3s;
+}
+phone-number {
+    font-size: 1.3rem;
+    font-weight: 600;
+    color: #6366f1; /* Matching your theme color */
+    margin-top: 10px;
+    margin-bottom: 10px;
+}
+
+.contact-btn:hover {
+    background: #6366f1;
+    transform: translateY(-3px);
+}
+
+.social-links { margin-top: 20px; }
+.social-links a { margin-right: 20px; color: #6366f1; text-decoration: none; font-weight: 600;}
